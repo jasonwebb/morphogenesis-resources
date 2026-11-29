@@ -1,0 +1,7 @@
+- name: Fulgerites - branching structures of fused glass made by lightning when it strikes sand
+  url: https://en.wikipedia.org/wiki/Fulgurite
+- name: Lichtenburg figures
+  url: https://en.wikipedia.org/wiki/Lichtenberg_figure
+  description: Branching structures that appear on the surface or inside of materials when exposed to extreme electric discharges
+  related-topics:
+    - dielectric breakdown model (DBM)

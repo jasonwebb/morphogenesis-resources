@@ -1,0 +1,134 @@
+- name: Ah-Shi-Sle-Pah Wilderness Study Area
+  url: https://en.wikipedia.org/wiki/Ah-Shi-Sle-Pah_Wilderness_Study_Area
+  country: USA
+  region: New Mexico
+  continent: North America
+- name: Cave of the Crystals
+  url: https://en.wikipedia.org/wiki/Cave_of_the_Crystals
+  country: Mexico
+  continent: North America
+- name: Chocolate Hills
+  url: https://en.wikipedia.org/wiki/Chocolate_Hills
+  country: Philippines
+  continent: Asia
+- name: Crowley Lake Columns
+  url: https://en.wikipedia.org/wiki/Crowley_Lake_Columns
+  country: USA
+  region: California
+  continent: North America
+- name: Danakil Depression
+  url: https://en.wikipedia.org/wiki/Danakil_Depression
+  country: Ethiopia
+  continent: Africa
+- name: Danxia Landforms
+  url: https://en.wikipedia.org/wiki/Danxia_Landforms
+  country: China
+  continent: Asia
+- name: Devil's Tower
+  url: https://en.wikipedia.org/wiki/Devil's_Tower
+  country: USA
+  region: Wyoming
+  continent: North America
+- name: Eisriesenwelt
+  url: https://en.wikipedia.org/wiki/Eisriesenwelt
+  country: Austria
+  continent: Europe
+- name: Fantasy Canyon
+  url: https://en.wikipedia.org/wiki/Fantasy_Canyon
+  country: USA
+  region: Utah
+  continent: North America
+- name: Fingal's Cave
+  url: https://en.wikipedia.org/wiki/Fingal's_Cave
+  country: United Kingdom
+  region: Scotland
+  continent: Europe
+- name: Fly Geyser
+  url: https://en.wikipedia.org/wiki/Fly_Geyser
+  country: USA
+  region: Nevada
+  continent: North America
+- name: Fosso Bianco
+  url: https://en.wikipedia.org/wiki/Fosso_Bianco
+  country: Italy
+  continent: Europe
+- name: Giant's Causeway
+  url: https://en.wikipedia.org/wiki/Giant's_Causeway
+  country: United Kingdom
+  continent: Europe
+- name: Glowworm Tunnel
+  url: https://en.wikipedia.org/wiki/Glowworm_Tunnel
+  country: Australia
+  continent: Oceania
+- name: Indian Echo Caverns
+  url: https://en.wikipedia.org/wiki/Indian_Echo_Caverns
+  country: USA
+  region: Pennsylvania
+  continent: North America
+- name: Moeraki Boulders of Koekohe Beach
+  url: https://en.wikipedia.org/wiki/Moeraki_Boulders_of_Koekohe_Beach
+  country: New Zealand
+  continent: Oceania
+- name: Pamukkale
+  url: https://en.wikipedia.org/wiki/Pamukkale
+  country: Turkey
+  continent: Asia
+- name: Parc National de l'Ankarana
+  url: https://en.wikipedia.org/wiki/Ankarana_Reserve
+  country: Madagascar
+  continent: Africa
+- name: Punakaiki Pancake Rocks
+  url: https://en.wikipedia.org/wiki/Punakaiki_Pancake_Rocks
+  country: New Zealand
+  continent: Oceania
+- name: Rodadero Slides
+  city: Cusco
+  country: Peru
+  continent: South America
+- name: Socotra Island
+  url: https://en.wikipedia.org/wiki/Socotra_Island
+  country: Yemen
+  continent: Asia
+- name: Stone Forest
+  country: China
+  continent: Asia
+- name: Svartifoss waterfall at Skaftafell National Park
+  url: https://en.wikipedia.org/wiki/Svartifoss_waterfall_at_Skaftafell_National_Park
+  country: Iceland
+  continent: Europe
+- name: Tatami-ishi
+  url: https://en.wikipedia.org/wiki/Tatami-ishi
+  country: Japan
+  continent: Asia
+- name: Tessellated Pavement
+  url: https://en.wikipedia.org/wiki/Tessellated_Pavement
+  city: Eaglehawk Neck
+  country: Australia
+  region: Tasmania
+  continent: Oceania
+- name: The Wave
+  url: https://en.wikipedia.org/wiki/The_Wave_(Arizona)
+  country: USA
+  region: Arizona
+  continent: North America
+- name: Toadstool Geologic Park
+  url: https://en.wikipedia.org/wiki/Toadstool_Geologic_Park
+  country: USA
+  region: Nebraska
+  continent: North America
+- name: Vale da Lua
+  url: https://en.wikipedia.org/wiki/Vale_da_Lua
+  country: Brazil
+  continent: South America
+- name: Wave Rock
+  url: https://en.wikipedia.org/wiki/Wave_Rock
+  country: Australia
+  continent: Oceania
+- name: White Desert
+  url: https://en.wikipedia.org/wiki/White_Desert_National_Park
+  country: Egypt
+  continent: Africa
+- name: Yangykala Canyon
+  url: https://en.wikipedia.org/wiki/Yangykala_Canyon
+  country: Turkmenistan
+  continent: Asia

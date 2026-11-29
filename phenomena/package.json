@@ -1,0 +1,9 @@
+{
+  "private": true,
+  "scripts": {
+    "generate:phenomena": "node generate-phenomena-index.js"
+  },
+  "dependencies": {
+    "yaml": "^2.8.2"
+  }
+}

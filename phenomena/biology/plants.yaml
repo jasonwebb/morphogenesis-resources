@@ -1,0 +1,16 @@
+- name: Banksia pods
+  url: https://en.wikipedia.org/wiki/Banksia
+- name: Leaf venation
+  url: https://en.wikipedia.org/wiki/Leaf#Venation
+- name: Pollen
+  url: https://en.wikipedia.org/wiki/Pollen
+- name: Romanesco Broccoli
+  url: https://en.wikipedia.org/wiki/Romanesco_Broccoli
+  related_topics:
+    - recursion
+    - self-similarity
+    - phyllotaxis
+    - branching
+    - growth
+- name: Succulents
+  url: https://en.wikipedia.org/wiki/Succulents

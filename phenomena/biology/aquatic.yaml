@@ -1,0 +1,19 @@
+- name: Gorgonian sea fan corals
+  description: Flat, fan-like soft corals with complex branching structures.
+  related_topics:
+    - diffusion-limited-aggregation-dla
+- name: Coral
+  url: https://en.wikipedia.org/wiki/Coral
+- name: Nautilus shell
+  description: A coiled, chambered shell of the nautilus, a marine mollusk.
+  related_topics:
+    - golden-ratio
+  url: https://en.wikipedia.org/wiki/Nautilus_shell
+- name: Nudibranchs
+  url: https://en.wikipedia.org/wiki/Nudibranchs
+- name: Textile cone snail shells
+  description: A species of predatory sea snail known for its intricately patterned shell.
+  url: https://en.wikipedia.org/wiki/Conus_textile
+  image: conus-textile-shells.jpg
+  related_topics:
+    - cellular-automata
