@@ -252,15 +252,33 @@ Process that acts on continuous chains of nodes connected by lines using simple 
 
 _Algorithm at a glance:_
 
-2D:
+<details>
+  <summary>2D version</summary>
 
 1. Begin with a set of nodes connected in a chain-like fashion to form a path (or multiple paths). Each node should have a maximum of two neighbors (one preceding, one following).
-2. In each tick of the simulation, for each node:
-   1. Move node towards it's connected neighbor nodes (attraction).
-   2. If node gets too close to _any_ nearby nodes (connected or not), move it away from them (repulsion).
-   3. Move node towards the midpoint of an imaginary line between it's preceding and following nodes (alignment). It wants to rest equidistance between them with as little deflection as possible.
-3. In each tick of the simulation, evaluate the distances between each pair of connected nodes. If too great, insert a new node between them (adaptive subdivision).
-4. At some interval, insert new nodes in the chain to over-constrain the system and induce growth. The bends and undulations that emerge are a result of the system trying to equalize the forces using the rules defined in step 2.
+1. In each tick of the simulation, for each node:
+   1. Move node towards its connected neighbor nodes (attraction).
+   1. If node gets too close to _any_ nearby nodes (connected or not), move it away from them (repulsion).
+   1. Move node towards the midpoint of an imaginary line between its preceding and following nodes (alignment). It wants to rest equidistant between them with as little deflection as possible.
+1. In each tick of the simulation, evaluate the distances between each pair of connected nodes. If too great, insert a new node between them (adaptive subdivision).
+1. At some interval, insert new nodes in the chain to over-constrain the system and induce growth. The bends and undulations that emerge are a result of the system trying to equalize the forces using the rules defined in step 2.
+
+</details>
+
+<details>
+  <summary>3D version</summary>
+
+1. Begin with a set of nodes (vertices) connected by edges to form a network of triangular faces: in other words, a 3D mesh. Each node has a set of connected neighbors (one per shared edge).
+1. In each tick of the simulation, for each node:
+   1. Move node towards its connected neighbor nodes (attraction).
+   1. If node gets too close to _any_ nearby nodes (connected or not), other geometry, or container walls, move it away from them (repulsion).
+   1. Move node towards the centroid of an imaginary ring connecting its neighboring nodes (alignment). It wants to rest equidistant between them on the local surface plane with as little deflection as possible.
+   1. (Optional) Push node outward along its vertex normal based on enclosed volume loss to maintain interior inflation (volume preservation).
+   1. (Optional) Clamp or reflect node position to keep it within a target bounding shape or SDF field (container constraint).
+1. In each tick of the simulation, evaluate the distances between each pair of connected nodes. If too great, insert a new node between them and subdivide the surrounding faces (adaptive subdivision).
+1. At some interval, insert new nodes into the mesh faces to over-constrain the system and induce growth. The folds and undulations that emerge are a result of the system trying to equalize the forces in 3D space using the rules defined in step 2.
+
+</details>
 
 _Articles and discussions:_
 
