@@ -268,8 +268,6 @@ _Algorithm at a glance:_
 <details>
   <summary>3D version</summary>
 
-<br>
-
 1. Begin with a set of nodes (vertices) connected by edges to form a network of triangular faces: in other words, a 3D mesh. Each node has a set of connected neighbors (one per shared edge).
 1. In each tick of the simulation, for each node:
    1. Move node towards its connected neighbor nodes (attraction).
